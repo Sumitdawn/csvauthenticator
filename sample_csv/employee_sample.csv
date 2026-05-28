@@ -1,0 +1,4 @@
+employee_id,employee_name,department,email,phone,joining_date
+1001,Anita Desai,Operations,anita.desai@tatasteel.com,+91 98765 43210,2024-01-09
+1002,Manish Singh,Finance,manish.singh@tatasteel.com,+91 91234 56789,2024-02-15
+1003,Priya Sharma,Engineering,priya.sharma@tatasteel.com,+91 99876 54321,2024-03-02
